@@ -1,6 +1,7 @@
-import java.awt.Font; 
+import java.awt.Font;
+
 import javax.swing.JButton; 
-import javax.swing.JFrame; 
+import javax.swing.JFrame;
 import javax.swing.JLabel; 
  
 public class TelaInicial extends JFrame { 
